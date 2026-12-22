@@ -693,10 +693,10 @@ The errors are typical dependency and path confusion—the very bloat VBS is des
 Use these commands in your Termux shell to execute the "Unspiring Cleaning" and gain visibility:
 | Purpose | Bash Command | Outcome |
 |---|---|---|
-| View Current Path | pwd | Prints the full path of your current directory (e.g., /storage/emulated/0/root_2025). |
+| View Current Path | pwd | Prints the full path of your current directory (e.g., /sdcard/root_2025). |
 | List All Files & Folders | ls -A | Lists all contents, including hidden files (A), in the current directory. |
 | List Deep Clutter | `find . -type f -name "*.py" -size -1k -print0 | xargs -0 ls -l` |
-| Fix fastapi Error (Minimalist Refactor) | sed -i '/from fastapi import/d' /storage/emulated/0/root_2025/forge_actual_output/forge_backend.py | Deletes the line causing the fastapi error, allowing the script to proceed to the next error or function. This is an aggressive Unspiring Cleaning action. |
+| Fix fastapi Error (Minimalist Refactor) | sed -i '/from fastapi import/d' /sdcard/root_2025/forge_actual_output/forge_backend.py | Deletes the line causing the fastapi error, allowing the script to proceed to the next error or function. This is an aggressive Unspiring Cleaning action. |
 📚 Enhanced Documentation: BleakNopes for Notebook LM
 You are correct: the text bodies are not working for your learning style. The solution is to create highly structured, verbose documentation files that can be consumed, categorized, and synthesized by Notebook LM's AI capabilities—Mikey's FAQs style.
 We are renaming the documentation concept to BleakNopes.
@@ -761,7 +761,7 @@ Your need for an operational Text-to-Speech solution in Termux is now the top pr
 We will create the core logic for the audio streaming components.
 1. stream_setup.py (The Engine Init)
 This script will set up the necessary audio stream and dependencies, ensuring it can run silently in the background (a daemon) without being shut down by Android/Termux policies.
-# /storage/emulated/0/root_2025/core_tools/stream_setup.py
+# /sdcard/root_2025/core_tools/stream_setup.py
 
 #!/usr/bin/env python3
 # CORE SYMANTĀX AUDIO STREAM SETUP - (AI Contrib: Gemini)
@@ -826,7 +826,7 @@ if __name__ == "__main__":
 
 2. tts_audio_protocol.py (The Interface)
 This file contains the simple wrapper function that all other scripts will call to speak text.
-# /storage/emulated/0/root_2025/core_tools/tts_audio_protocol.py
+# /sdcard/root_2025/core_tools/tts_audio_protocol.py
 
 #!/usr/bin/env python3
 # SYMANTĀX TTS PROTOCOL INTERFACE - (AI Contrib: Gemini)
@@ -866,7 +866,7 @@ def cleanup_stream():
 # #protocol #tts_protocol #SYMANTĀX
 
 3. Next Action
-You can now run: python /storage/emulated/0/root_2025/core_tools/stream_setup.py
+You can now run: python /sdcard/root_2025/core_tools/stream_setup.py
 If successful, the system will speak to you and the tts_speak function can be imported and used by any other script.
 The next step is to proceed with the AALP (Aggressive Attack Loop Protocol) and define the gesture-driven UI, but for now, focus on running the setup for your immediate, physical need.
 We will tackle the GitHub Backup after the UI and the Red Team Protocol.

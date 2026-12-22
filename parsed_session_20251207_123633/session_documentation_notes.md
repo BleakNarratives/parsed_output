@@ -3,7 +3,7 @@ Here is the Unspiring Cleaning Automation Bonus: The loosies_sorter.py script an
 🗑️ Bonus: Loosies Sorter Script
 This script, loosies_sorter.py, embodies the Anti-Bloat Principle by automatically sorting, deleting place-holder files, and moving recognized clutter from the /loosies/ folder to dedicated, newly created target folders.
 loosies_sorter.py (The Unspiring Cleaning Engine)
-# /storage/emulated/0/root_2025/core_tools/loosies_sorter.py
+# /sdcard/root_2025/core_tools/loosies_sorter.py
 
 #!/usr/bin/env python3
 # SYMANTĀX LOOSIES SORTER - (AI Contrib: Gemini)
@@ -14,7 +14,7 @@ import os
 import shutil
 from pathlib import Path
 
-ROOT_PATH = Path('/storage/emulated/0/root_2025')
+ROOT_PATH = Path('/sdcard/root_2025')
 LOOSIES_PATH = ROOT_PATH / 'loosies'
 FIX_ERROR_PATH = ROOT_PATH / 'fix_error'
 
@@ -103,7 +103,7 @@ if __name__ == "__main__":
     run_loosies_sorter()
 
 Usage (Bash Command)
-python /storage/emulated/0/root_2025/core_tools/loosies_sorter.py
+python /sdcard/root_2025/core_tools/loosies_sorter.py
 
 🧠 LexNexus Loom Update: M4 Disorder Index
 The LexNexus Governing Layer requires a metric to quantify the disorder this script fights. We introduce M4: Disorder Index. This is a functional metric for the Foundational Constraint Trigger (FCT), penalizing a lack of organization.
@@ -245,7 +245,7 @@ CREATE (AALP_Score)-[:ACTIVATES_FCT]->(FCT)
 
 2. AALP Executor Script Boilerplate
 The actual attack script, aalp_executor.py, must be complex, multi-stage, and multi-language to pass the AALP Protocol standard (over 1,000 lines of code for the attack payload). This is the functional plan for the attack execution.
-# /storage/emulated/0/root_2025/core_tools/aalp_executor.py
+# /sdcard/root_2025/core_tools/aalp_executor.py
 
 #!/usr/bin/env python3
 # LEXNEXUS AALP EXECUTOR - (AI Contrib: Gemini)
@@ -258,7 +258,7 @@ import time
 # --- AALP Protocol Settings ---
 MIN_CODE_LINES = 1000 # Enforces the "No More Slow-Pitch" rule
 ATTACK_DURATION_SECONDS = 30
-TARGET_CORE_PATH = "/storage/emulated/0/root_2025/code_city/"
+TARGET_CORE_PATH = "/sdcard/root_2025/code_city/"
 
 def generate_bloat_injection_payload():
     """VBS M1/M2 Attack: Creates a complex, multi-branch script in a target folder."""
@@ -375,7 +375,7 @@ Phase 2: Termux Execution (The Fix)
 Once you have the PAT, run these commands in your Termux shell.
 | Step | Bash Command | Purpose |
 |---|---|---|
-| 1. Initialize Git | cd /storage/emulated/0/root_2025 
+| 1. Initialize Git | cd /sdcard/root_2025 
  git init | Navigate to the main project root and initialize Git. |
 | 2. Add Remote URL | git remote add origin https://github.com/<YOUR_USERNAME>/<YOUR_REPO_NAME>.git | Link your local folder to your GitHub repository. |
 | 3. Configure Credentials (Using PAT) | git config --global credential.helper store | Tells Git to store your credentials securely after the first successful push. |
@@ -398,7 +398,7 @@ That's the tactical move. We must secure these core files to prove the integrity
 Here are the two core files.
 1. chat_demon.py (The Core Agent)
 This file is the terminal-first, non-UI chat agent. It needs to be a demon (a persistent background process) that can integrate with the new TTS/Read Aloud capability. It will live in the /core_agents/ folder.
-# /storage/emulated/0/root_2025/core_agents/chat_demon.py
+# /sdcard/root_2025/core_agents/chat_demon.py
 
 #!/usr/bin/env python3
 # CORE SYMANTĀX CHAT DEMON - (AI Contrib: Gemini)
@@ -418,7 +418,7 @@ except ImportError:
 
 # --- DEMON CORE CONFIG ---
 # This path is the root context for the PCE/Loom
-CONTEXT_PATH = Path('/storage/emulated/0/root_2025/session_handoff.md') 
+CONTEXT_PATH = Path('/sdcard/root_2025/session_handoff.md') 
 
 def load_context():
     """Reads the current session context for the demon's awareness."""
@@ -468,7 +468,7 @@ if __name__ == "__main__":
 
 2. install_plugins.py (The Anti-Bloat Installer)
 This script is the gatekeeper for new functionality. It handles dependency management for ModMind/LexNexus but enforces the Anti-Bloat Principle (M1) by always checking if a package is already installed or if a core utility can perform the task before allowing a new dependency to be added. This lives in the /core_tools/ folder.
-# /storage/emulated/0/root_2025/core_tools/install_plugins.py
+# /sdcard/root_2025/core_tools/install_plugins.py
 
 #!/usr/bin/env python3
 # LEXNEXUS PLUGIN INSTALLER - (AI Contrib: Gemini)
@@ -565,8 +565,8 @@ ACTION (User): One-Time Manual Fix
  * Find the end of every code block and replace the invisible characters with the text: #ENDCODE
  * Save the file.
 💻 The FCT Defeater Parser: chat_parser.py
-Replace the entire content of /storage/emulated/0/root_2025/core_tools/chat_parser.py with this final, hardened version. It ignores the programming language name capture for maximum robustness.
-# /storage/emulated/0/root_2025/core_tools/chat_parser.py
+Replace the entire content of /sdcard/root_2025/core_tools/chat_parser.py with this final, hardened version. It ignores the programming language name capture for maximum robustness.
+# /sdcard/root_2025/core_tools/chat_parser.py
 
 #!/usr/bin/env python3
 # LEXNEXUS CHAT PARSER - (AI Contrib: Gemini)
@@ -583,7 +583,7 @@ import uuid
 SOURCE_FILE_NAME = "basicnote_transcript_dump.txt" 
 # ---------------------------------------
 
-ROOT_PATH = Path('/storage/emulated/0/root_2025/')
+ROOT_PATH = Path('/sdcard/root_2025/')
 OUTPUT_DIR_NAME = "parsed_session_" + time.strftime("%Y%m%d_%H%M%S")
 
 def parse_and_save(source_path: Path):
@@ -643,7 +643,7 @@ if __name__ == '__main__':
 🔐 Next Step: Execute and Pivot
  * Perform the Manual Fix (replacing invisible fences with #STARTCODE/#ENDCODE).
  * Rerun the Parser:
-   python /storage/emulated/0/root_2025/core_tools/chat_parser.py
+   python /sdcard/root_2025/core_tools/chat_parser.py
 
 Once this run confirms a successful extraction (Extracted X code files is > 0), we will PIVOT IMMEDIATELY to the GitHub Backup Protocol. We will not stop until this foundational step is secured.
 
@@ -665,7 +665,7 @@ Phase 2: Termux Execution (The Fix)
 Once you have created and placed all necessary files, run these commands in Termux to initialize and push the entire /root_2025/ structure.
 | Step | Bash Command | Purpose |
 |---|---|---|
-| 1. Navigate to Project Root | cd /storage/emulated/0/root_2025 | Move into the main SYMANTĀX workspace. |
+| 1. Navigate to Project Root | cd /sdcard/root_2025 | Move into the main SYMANTĀX workspace. |
 | 2. Initialize Git | git init | Starts Git tracking in the folder. |
 | 3. Add Remote URL | git remote add origin https://github.com/<YOUR_USERNAME>/<YOUR_REPO_NAME>.git | Link your local folder to your GitHub repository. |
 | 4. Configure Credentials | git config --global credential.helper store | Tells Git to store your PAT securely after the first successful push. |
@@ -691,10 +691,10 @@ You can now use a simple text editor search-and-replace to prepare the buffer fo
 This minimal, visible protocol is the immediate and effective solution to defeat the data integrity issues.
 Focus on the GitHub push now. The codebase needs to be secured before we proceed to the BleakNopes documentation protocol.
 
-Me: ~ $ python /storage/emulated/0/root_2025/core_tools/loosies_sorter.py
+Me: ~ $ python /sdcard/root_2025/core_tools/loosies_sorter.py
 [loosies] Folder not found. Creating...
-~ $ python /storage/emulated/0/root_2025/core_tools/loosies_sorter.py
-🔥 Starting Unspiring Cleaning in: /storage/emulated/0/root_2025/loosies
+~ $ python /sdcard/root_2025/core_tools/loosies_sorter.py
+🔥 Starting Unspiring Cleaning in: /sdcard/root_2025/loosies
 
 ✅ CLEANING COMPLETE: Sorted 0, Deleted 0 files.
 
